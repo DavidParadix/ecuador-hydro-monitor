@@ -2,14 +2,14 @@
     {
         "plant_key": "mazar",
         "plant_name": "Embalse Mazar (Complejo Paute)",
-        "timestamp": "2026-12-10T22:12:30.009267+00:00",
+        "timestamp": "2026-12-11T23:04:33.121706+00:00",
         "gis_satellite_data": {
             "raster_source": "Copernicus Sentinel-2 L2A (Cloud Optimized GeoTIFF)",
             "mean_ndwi": 0.6618936555178306,
             "water_area_km2": 5.0,
             "derived_water_level_msnm": 2124.0
         },
-        "basin_rainfall_mm": 21.8,
+        "basin_rainfall_mm": 9.7,
         "sediment_analysis": {
             "ndti_value": 0.171,
             "sediment_risk": "MODERADO (Monitorear desarenadores)"
@@ -34,14 +34,14 @@
     {
         "plant_key": "paute_molino",
         "plant_name": "Central Paute-Molino",
-        "timestamp": "2026-12-10T22:12:30.055375+00:00",
+        "timestamp": "2026-12-11T23:04:33.248358+00:00",
         "gis_satellite_data": {
             "raster_source": "Copernicus Sentinel-2 L2A (Cloud Optimized GeoTIFF)",
             "mean_ndwi": 0.6618936555178306,
             "water_area_km2": 5.0,
             "derived_water_level_msnm": 2009.0
         },
-        "basin_rainfall_mm": 45.2,
+        "basin_rainfall_mm": 46.6,
         "sediment_analysis": {
             "ndti_value": 0.171,
             "sediment_risk": "MODERADO (Monitorear desarenadores)"
@@ -66,14 +66,14 @@
     {
         "plant_key": "sopladora",
         "plant_name": "Central Paute-Sopladora",
-        "timestamp": "2026-12-10T22:12:30.100938+00:00",
+        "timestamp": "2026-12-11T23:04:33.443185+00:00",
         "gis_satellite_data": {
             "raster_source": "Copernicus Sentinel-2 L2A (Cloud Optimized GeoTIFF)",
             "mean_ndwi": 0.6618936555178306,
             "water_area_km2": 5.0,
             "derived_water_level_msnm": 2009.0
         },
-        "basin_rainfall_mm": 8.0,
+        "basin_rainfall_mm": 3.8,
         "sediment_analysis": {
             "ndti_value": 0.171,
             "sediment_risk": "MODERADO (Monitorear desarenadores)"
@@ -98,14 +98,14 @@
     {
         "plant_key": "coca_codo_sinclair",
         "plant_name": "Central Coca Codo Sinclair",
-        "timestamp": "2026-12-10T22:12:30.177932+00:00",
+        "timestamp": "2026-12-11T23:04:33.569148+00:00",
         "gis_satellite_data": {
             "raster_source": "Copernicus Sentinel-2 L2A (Cloud Optimized GeoTIFF)",
             "mean_ndwi": 0.6618936555178306,
             "water_area_km2": 5.0,
             "derived_water_level_msnm": 2009.0
         },
-        "basin_rainfall_mm": 16.7,
+        "basin_rainfall_mm": 7.8,
         "sediment_analysis": {
             "ndti_value": 0.171,
             "sediment_risk": "MODERADO (Monitorear desarenadores)"
